@@ -2,7 +2,7 @@
 // PENGATURAN PASSWORD (UBAH DI SINI)
 // ==========================================
 const SECRET_PASSWORD = "18122006"; // Ganti dengan password yang kamu inginkan (huruf kecil/besar tidak berpengaruh)
-const TYPEWRITER_MESSAGE = "Sebuah rangkuman momen berharga dan doa terbaik untukmu hari ini.";
+const TYPEWRITER_MESSAGE = "Video ini ku edit pake am dan preset semoga disuka ya😔🫶🏻.";
 // ==========================================
 
 document.addEventListener('DOMContentLoaded', () => {
